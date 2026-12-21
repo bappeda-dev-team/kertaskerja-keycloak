@@ -10,7 +10,7 @@ ENV KC_METRICS_ENABLED=${KC_METRICS_ENABLED}
 
 WORKDIR /opt/keycloak
 # copy custom spi jar
-COPY spi /opt/keycloak/providers
+# COPY spi /opt/keycloak/providers
 
 # Build optimized Keycloak
 RUN /opt/keycloak/bin/kc.sh build --db=postgres
